@@ -1,0 +1,3830 @@
+[
+  {
+    "symbol":"AALI",
+    "name":"Astra Agro Lestari"
+  },
+  {
+    "symbol":"ABBA",
+    "name":"Mahaka Media"
+  },
+  {
+    "symbol":"ABDA",
+    "name":"Asuransi Bina Dana Arta"
+  },
+  {
+    "symbol":"ABMM",
+    "name":"ABM Investama"
+  },
+  {
+    "symbol":"ACES",
+    "name":"Aspirasi Hidup Indonesia"
+  },
+  {
+    "symbol":"ACST",
+    "name":"Acset Indonusa"
+  },
+  {
+    "symbol":"ADES",
+    "name":"Akasha Wira International"
+  },
+  {
+    "symbol":"ADHI",
+    "name":"Adhi Karya (Persero)"
+  },
+  {
+    "symbol":"AISA",
+    "name":"FKS Food Sejahtera"
+  },
+  {
+    "symbol":"AKKU",
+    "name":"Anugerah Kagum Karya Utama"
+  },
+  {
+    "symbol":"AKPI",
+    "name":"Argha Karya Prima Industry"
+  },
+  {
+    "symbol":"AKRA",
+    "name":"AKR Corporindo"
+  },
+  {
+    "symbol":"AKSI",
+    "name":"Mineral Sumberdaya Mandiri"
+  },
+  {
+    "symbol":"ALDO",
+    "name":"Alkindo Naratama"
+  },
+  {
+    "symbol":"ALKA",
+    "name":"Alakasa Industrindo"
+  },
+  {
+    "symbol":"ALMI",
+    "name":"Alumindo Light Metal Industry "
+  },
+  {
+    "symbol":"ALTO",
+    "name":"Tri Banyan Tirta"
+  },
+  {
+    "symbol":"AMAG",
+    "name":"Asuransi Multi Artha Guna"
+  },
+  {
+    "symbol":"AMFG",
+    "name":"Asahimas Flat Glass"
+  },
+  {
+    "symbol":"AMIN",
+    "name":"Ateliers Mecaniques D Indonesi"
+  },
+  {
+    "symbol":"AMRT",
+    "name":"Sumber Alfaria Trijaya"
+  },
+  {
+    "symbol":"ANJT",
+    "name":"Austindo Nusantara Jaya"
+  },
+  {
+    "symbol":"ANTM",
+    "name":"Aneka Tambang"
+  },
+  {
+    "symbol":"APEX",
+    "name":"Apexindo Pratama Duta"
+  },
+  {
+    "symbol":"APIC",
+    "name":"Pacific Strategic Financial"
+  },
+  {
+    "symbol":"APII",
+    "name":"Arita Prima Indonesia"
+  },
+  {
+    "symbol":"APLI",
+    "name":"Asiaplast Industries"
+  },
+  {
+    "symbol":"APLN",
+    "name":"Agung Podomoro Land"
+  },
+  {
+    "symbol":"ARGO",
+    "name":"Argo Pantes"
+  },
+  {
+    "symbol":"ARII",
+    "name":"Atlas Resources"
+  },
+  {
+    "symbol":"ARNA",
+    "name":"Arwana Citramulia"
+  },
+  {
+    "symbol":"ARTA",
+    "name":"Arthavest"
+  },
+  {
+    "symbol":"ARTI",
+    "name":"Ratu Prabu Energi"
+  },
+  {
+    "symbol":"ARTO",
+    "name":"Bank Jago"
+  },
+  {
+    "symbol":"ASBI",
+    "name":"Asuransi Bintang"
+  },
+  {
+    "symbol":"ASDM",
+    "name":"Asuransi Dayin Mitra"
+  },
+  {
+    "symbol":"ASGR",
+    "name":"Astra Graphia"
+  },
+  {
+    "symbol":"ASII",
+    "name":"Astra International"
+  },
+  {
+    "symbol":"ASJT",
+    "name":"Asuransi Jasa Tania"
+  },
+  {
+    "symbol":"ASMI",
+    "name":"Asuransi Maximus Graha Persada"
+  },
+  {
+    "symbol":"ASRI",
+    "name":"Alam Sutera Realty"
+  },
+  {
+    "symbol":"ASRM",
+    "name":"Asuransi Ramayana"
+  },
+  {
+    "symbol":"ASSA",
+    "name":"Adi Sarana Armada"
+  },
+  {
+    "symbol":"ATIC",
+    "name":"Anabatic Technologies"
+  },
+  {
+    "symbol":"AUTO",
+    "name":"Astra Otoparts"
+  },
+  {
+    "symbol":"BABP",
+    "name":"Bank MNC Internasional"
+  },
+  {
+    "symbol":"BACA",
+    "name":"Bank Capital Indonesia"
+  },
+  {
+    "symbol":"BAJA",
+    "name":"Saranacentral Bajatama"
+  },
+  {
+    "symbol":"BALI",
+    "name":"Bali Towerindo Sentra"
+  },
+  {
+    "symbol":"BAPA",
+    "name":"Bekasi Asri Pemula"
+  },
+  {
+    "symbol":"BATA",
+    "name":"Sepatu Bata"
+  },
+  {
+    "symbol":"BAYU",
+    "name":"Bayu Buana"
+  },
+  {
+    "symbol":"BBCA",
+    "name":"Bank Central Asia"
+  },
+  {
+    "symbol":"BBHI",
+    "name":"Allo Bank Indonesia"
+  },
+  {
+    "symbol":"BBKP",
+    "name":"Bank KB Indonesia"
+  },
+  {
+    "symbol":"BBLD",
+    "name":"Buana Finance"
+  },
+  {
+    "symbol":"BBMD",
+    "name":"Bank Mestika Dharma"
+  },
+  {
+    "symbol":"BBNI",
+    "name":"Bank Negara Indonesia (Persero)"
+  },
+  {
+    "symbol":"BBRI",
+    "name":"Bank Rakyat Indonesia (Persero)"
+  },
+  {
+    "symbol":"BBRM",
+    "name":"Pelayaran Nasional Bina Buana"
+  },
+  {
+    "symbol":"BBTN",
+    "name":"Bank Tabungan Negara (Persero)"
+  },
+  {
+    "symbol":"BBYB",
+    "name":"Bank Neo Commerce"
+  },
+  {
+    "symbol":"BCAP",
+    "name":"MNC Kapital Indonesia"
+  },
+  {
+    "symbol":"BCIC",
+    "name":"Bank JTrust Indonesia"
+  },
+  {
+    "symbol":"BCIP",
+    "name":"Bumi Citra Permai"
+  },
+  {
+    "symbol":"BDMN",
+    "name":"Bank Danamon Indonesia"
+  },
+  {
+    "symbol":"BEKS",
+    "name":"Bank Pembangunan Daerah Banten"
+  },
+  {
+    "symbol":"BEST",
+    "name":"Bekasi Fajar Industrial Estate"
+  },
+  {
+    "symbol":"BFIN",
+    "name":"BFI Finance  Indonesia"
+  },
+  {
+    "symbol":"BGTG",
+    "name":"Bank Ganesha"
+  },
+  {
+    "symbol":"BHIT",
+    "name":"MNC Asia Holding"
+  },
+  {
+    "symbol":"BIKA",
+    "name":"Binakarya Jaya Abadi"
+  },
+  {
+    "symbol":"BIMA",
+    "name":"Primarindo Asia Infrastructure"
+  },
+  {
+    "symbol":"BINA",
+    "name":"Bank Ina Perdana"
+  },
+  {
+    "symbol":"BIPI",
+    "name":"Astrindo Nusantara Infrastruktur"
+  },
+  {
+    "symbol":"BIPP",
+    "name":"Bhuwanatala Indah Permai"
+  },
+  {
+    "symbol":"BIRD",
+    "name":"Blue Bird"
+  },
+  {
+    "symbol":"BISI",
+    "name":"BISI International"
+  },
+  {
+    "symbol":"BJBR",
+    "name":"Bank Pembangunan Daerah Jawa Barat dan Banten"
+  },
+  {
+    "symbol":"BJTM",
+    "name":"Bank Pembangunan Daerah Jawa Timur"
+  },
+  {
+    "symbol":"BKDP",
+    "name":"Bukit Darmo Property"
+  },
+  {
+    "symbol":"BKSL",
+    "name":"Sentul City"
+  },
+  {
+    "symbol":"BKSW",
+    "name":"Bank QNB Indonesia"
+  },
+  {
+    "symbol":"BLTA",
+    "name":"Berlian Laju Tanker"
+  },
+  {
+    "symbol":"BLTZ",
+    "name":"Graha Layar Prima"
+  },
+  {
+    "symbol":"BMAS",
+    "name":"Bank Maspion Indonesia"
+  },
+  {
+    "symbol":"BMRI",
+    "name":"Bank Mandiri (Persero)"
+  },
+  {
+    "symbol":"BMSR",
+    "name":"Bintang Mitra Semestaraya"
+  },
+  {
+    "symbol":"BMTR",
+    "name":"Global Mediacom"
+  },
+  {
+    "symbol":"BNBA",
+    "name":"Bank Bumi Arta"
+  },
+  {
+    "symbol":"BNBR",
+    "name":"Bakrie & Brothers"
+  },
+  {
+    "symbol":"BNGA",
+    "name":"Bank CIMB Niaga"
+  },
+  {
+    "symbol":"BNII",
+    "name":"Bank Maybank Indonesia"
+  },
+  {
+    "symbol":"BNLI",
+    "name":"Bank Permata"
+  },
+  {
+    "symbol":"BOLT",
+    "name":"Garuda Metalindo"
+  },
+  {
+    "symbol":"BPFI",
+    "name":"Woori Finance Indonesia"
+  },
+  {
+    "symbol":"BPII",
+    "name":"Batavia Prosperindo Internasional"
+  },
+  {
+    "symbol":"BRAM",
+    "name":"Indo Kordsa"
+  },
+  {
+    "symbol":"BRMS",
+    "name":"Bumi Resources Minerals"
+  },
+  {
+    "symbol":"BRNA",
+    "name":"Berlina"
+  },
+  {
+    "symbol":"BRPT",
+    "name":"Barito Pacific"
+  },
+  {
+    "symbol":"BSDE",
+    "name":"Bumi Serpong Damai"
+  },
+  {
+    "symbol":"BSIM",
+    "name":"Bank Sinarmas"
+  },
+  {
+    "symbol":"BSSR",
+    "name":"Baramulti Suksessarana"
+  },
+  {
+    "symbol":"BSWD",
+    "name":"Bank Of India Indonesia"
+  },
+  {
+    "symbol":"BTEK",
+    "name":"Bumi Teknokultura Unggul"
+  },
+  {
+    "symbol":"BTEL",
+    "name":"Bakrie Telecom"
+  },
+  {
+    "symbol":"BTON",
+    "name":"Betonjaya Manunggal"
+  },
+  {
+    "symbol":"BTPN",
+    "name":"Bank SMBC Indonesia"
+  },
+  {
+    "symbol":"BUDI",
+    "name":"Budi Starch & Sweetener"
+  },
+  {
+    "symbol":"BUKK",
+    "name":"Bukaka Teknik Utama"
+  },
+  {
+    "symbol":"BULL",
+    "name":"Buana Lintas Lautan"
+  },
+  {
+    "symbol":"BUMI",
+    "name":"Bumi Resources"
+  },
+  {
+    "symbol":"BUVA",
+    "name":"Bukit Uluwatu Villa"
+  },
+  {
+    "symbol":"BVIC",
+    "name":"Bank Victoria International"
+  },
+  {
+    "symbol":"BWPT",
+    "name":"Eagle High Plantations"
+  },
+  {
+    "symbol":"BYAN",
+    "name":"Bayan Resources"
+  },
+  {
+    "symbol":"CANI",
+    "name":"Capitol Nusantara Indonesia"
+  },
+  {
+    "symbol":"CASS",
+    "name":"Cahaya Aero Services"
+  },
+  {
+    "symbol":"CEKA",
+    "name":"Wilmar Cahaya Indonesia"
+  },
+  {
+    "symbol":"CENT",
+    "name":"Centratama Telekomunikasi Indonesia"
+  },
+  {
+    "symbol":"CFIN",
+    "name":"Clipan Finance Indonesia"
+  },
+  {
+    "symbol":"CINT",
+    "name":"Chitose Internasional"
+  },
+  {
+    "symbol":"CITA",
+    "name":"Cita Mineral Investindo"
+  },
+  {
+    "symbol":"CLPI",
+    "name":"Colorpak Indonesia"
+  },
+  {
+    "symbol":"CMNP",
+    "name":"Citra Marga Nusaphala Persada "
+  },
+  {
+    "symbol":"CMPP",
+    "name":"AirAsia Indonesia"
+  },
+  {
+    "symbol":"CNKO",
+    "name":"Exploitasi Energi Indonesia"
+  },
+  {
+    "symbol":"CNTX",
+    "name":"Century Textile Industry"
+  },
+  {
+    "symbol":"COWL",
+    "name":"Cowell Development"
+  },
+  {
+    "symbol":"CPIN",
+    "name":"Charoen Pokphand Indonesia"
+  },
+  {
+    "symbol":"CPRO",
+    "name":"Central Proteina Prima"
+  },
+  {
+    "symbol":"CSAP",
+    "name":"Catur Sentosa Adiprana"
+  },
+  {
+    "symbol":"CTBN",
+    "name":"Citra Tubindo"
+  },
+  {
+    "symbol":"CTRA",
+    "name":"Ciputra Development"
+  },
+  {
+    "symbol":"CTTH",
+    "name":"Citatah"
+  },
+  {
+    "symbol":"DART",
+    "name":"Duta Anggada Realty"
+  },
+  {
+    "symbol":"DEFI",
+    "name":"Danasupra Erapacific"
+  },
+  {
+    "symbol":"DEWA",
+    "name":"Darma Henwa"
+  },
+  {
+    "symbol":"DGIK",
+    "name":"Nusa Konstruksi Enjiniring"
+  },
+  {
+    "symbol":"DILD",
+    "name":"Intiland Development"
+  },
+  {
+    "symbol":"DKFT",
+    "name":"Central Omega Resources"
+  },
+  {
+    "symbol":"DLTA",
+    "name":"Delta Djakarta"
+  },
+  {
+    "symbol":"DMAS",
+    "name":"Puradelta Lestari"
+  },
+  {
+    "symbol":"DNAR",
+    "name":"Bank Oke Indonesia"
+  },
+  {
+    "symbol":"DNET",
+    "name":"Indoritel Makmur Internasional"
+  },
+  {
+    "symbol":"DOID",
+    "name":"BUMA Internasional Grup"
+  },
+  {
+    "symbol":"DPNS",
+    "name":"Duta Pertiwi Nusantara"
+  },
+  {
+    "symbol":"DSFI",
+    "name":"Dharma Samudera Fishing Indust"
+  },
+  {
+    "symbol":"DSNG",
+    "name":"Dharma Satya Nusantara"
+  },
+  {
+    "symbol":"DSSA",
+    "name":"Dian Swastatika Sentosa"
+  },
+  {
+    "symbol":"DUTI",
+    "name":"Duta Pertiwi"
+  },
+  {
+    "symbol":"DVLA",
+    "name":"Darya-Varia Laboratoria"
+  },
+  {
+    "symbol":"DYAN",
+    "name":"Dyandra Media International"
+  },
+  {
+    "symbol":"ECII",
+    "name":"Electronic City Indonesia"
+  },
+  {
+    "symbol":"EKAD",
+    "name":"Ekadharma International"
+  },
+  {
+    "symbol":"ELSA",
+    "name":"Elnusa"
+  },
+  {
+    "symbol":"ELTY",
+    "name":"Bakrieland Development"
+  },
+  {
+    "symbol":"EMDE",
+    "name":"Megapolitan Developments"
+  },
+  {
+    "symbol":"EMTK",
+    "name":"Elang Mahkota Teknologi"
+  },
+  {
+    "symbol":"ENRG",
+    "name":"Energi Mega Persada"
+  },
+  {
+    "symbol":"EPMT",
+    "name":"Enseval Putera Megatrading"
+  },
+  {
+    "symbol":"ERAA",
+    "name":"Erajaya Swasembada"
+  },
+  {
+    "symbol":"ERTX",
+    "name":"Eratex Djaja"
+  },
+  {
+    "symbol":"ESSA",
+    "name":"ESSA Industries Indonesia"
+  },
+  {
+    "symbol":"ESTI",
+    "name":"Ever Shine Tex"
+  },
+  {
+    "symbol":"ETWA",
+    "name":"Eterindo Wahanatama"
+  },
+  {
+    "symbol":"EXCL",
+    "name":"XLSMART Telecom Sejahtera"
+  },
+  {
+    "symbol":"FAST",
+    "name":"Fast Food Indonesia"
+  },
+  {
+    "symbol":"FASW",
+    "name":"Fajar Surya Wisesa"
+  },
+  {
+    "symbol":"FISH",
+    "name":"FKS Multi Agro"
+  },
+  {
+    "symbol":"FMII",
+    "name":"Fortune Mate Indonesia"
+  },
+  {
+    "symbol":"FORU",
+    "name":"Fortune Indonesia"
+  },
+  {
+    "symbol":"FPNI",
+    "name":"Lotte Chemical Titan"
+  },
+  {
+    "symbol":"GAMA",
+    "name":"Aksara Global Development"
+  },
+  {
+    "symbol":"GDST",
+    "name":"Gunawan Dianjaya Steel"
+  },
+  {
+    "symbol":"GDYR",
+    "name":"Goodyear Indonesia"
+  },
+  {
+    "symbol":"GEMA",
+    "name":"Gema Grahasarana"
+  },
+  {
+    "symbol":"GEMS",
+    "name":"Golden Energy Mines"
+  },
+  {
+    "symbol":"GGRM",
+    "name":"Gudang Garam"
+  },
+  {
+    "symbol":"GIAA",
+    "name":"Garuda Indonesia (Persero)"
+  },
+  {
+    "symbol":"GJTL",
+    "name":"Gajah Tunggal"
+  },
+  {
+    "symbol":"GLOB",
+    "name":"Globe Kita Terang"
+  },
+  {
+    "symbol":"GMTD",
+    "name":"Gowa Makassar Tourism Developm"
+  },
+  {
+    "symbol":"GOLD",
+    "name":"Visi Telekomunikasi Infrastruk"
+  },
+  {
+    "symbol":"GOLL",
+    "name":"Golden Plantation"
+  },
+  {
+    "symbol":"GPRA",
+    "name":"Perdana Gapuraprima"
+  },
+  {
+    "symbol":"GSMF",
+    "name":"Equity Development Investment"
+  },
+  {
+    "symbol":"GTBO",
+    "name":"Garda Tujuh Buana"
+  },
+  {
+    "symbol":"GWSA",
+    "name":"Greenwood Sejahtera"
+  },
+  {
+    "symbol":"GZCO",
+    "name":"Gozco Plantations"
+  },
+  {
+    "symbol":"HADE",
+    "name":"Himalaya Energi Perkasa"
+  },
+  {
+    "symbol":"HDFA",
+    "name":"Radana Bhaskara Finance"
+  },
+  {
+    "symbol":"HERO",
+    "name":"DFI Retail Nusantara"
+  },
+  {
+    "symbol":"HEXA",
+    "name":"Hexindo Adiperkasa"
+  },
+  {
+    "symbol":"HITS",
+    "name":"Humpuss Intermoda Transportasi"
+  },
+  {
+    "symbol":"HMSP",
+    "name":"H.M. Sampoerna"
+  },
+  {
+    "symbol":"HOME",
+    "name":"Hotel Mandarine Regency"
+  },
+  {
+    "symbol":"HOTL",
+    "name":"Saraswati Griya Lestari"
+  },
+  {
+    "symbol":"HRUM",
+    "name":"Harum Energy"
+  },
+  {
+    "symbol":"IATA",
+    "name":"MNC Energy Investments"
+  },
+  {
+    "symbol":"IBFN",
+    "name":"Intan Baru Prana"
+  },
+  {
+    "symbol":"IBST",
+    "name":"Inti Bangun Sejahtera"
+  },
+  {
+    "symbol":"ICBP",
+    "name":"Indofood CBP Sukses Makmur"
+  },
+  {
+    "symbol":"ICON",
+    "name":"Island Concepts Indonesia"
+  },
+  {
+    "symbol":"IGAR",
+    "name":"Champion Pacific Indonesia"
+  },
+  {
+    "symbol":"IIKP",
+    "name":"Inti Agri Resources"
+  },
+  {
+    "symbol":"IKAI",
+    "name":"Intikeramik Alamasri Industri"
+  },
+  {
+    "symbol":"IKBI",
+    "name":"Sumi Indo Kabel"
+  },
+  {
+    "symbol":"IMAS",
+    "name":"Indomobil Sukses Internasional"
+  },
+  {
+    "symbol":"IMJS",
+    "name":"Indomobil Multi Jasa"
+  },
+  {
+    "symbol":"IMPC",
+    "name":"Impack Pratama Industri"
+  },
+  {
+    "symbol":"INAF",
+    "name":"Indofarma"
+  },
+  {
+    "symbol":"INAI",
+    "name":"Indal Aluminium Industry"
+  },
+  {
+    "symbol":"INCI",
+    "name":"Intanwijaya Internasional"
+  },
+  {
+    "symbol":"INCO",
+    "name":"Vale Indonesia"
+  },
+  {
+    "symbol":"INDF",
+    "name":"Indofood Sukses Makmur"
+  },
+  {
+    "symbol":"INDR",
+    "name":"Indo-Rama Synthetics"
+  },
+  {
+    "symbol":"INDS",
+    "name":"Indospring"
+  },
+  {
+    "symbol":"INDX",
+    "name":"Tanah Laut"
+  },
+  {
+    "symbol":"INDY",
+    "name":"Indika Energy"
+  },
+  {
+    "symbol":"INKP",
+    "name":"Indah Kiat Pulp & Paper"
+  },
+  {
+    "symbol":"INPC",
+    "name":"Bank Artha Graha Internasional"
+  },
+  {
+    "symbol":"INPP",
+    "name":"Indonesian Paradise Property"
+  },
+  {
+    "symbol":"INRU",
+    "name":"Toba Pulp Lestari"
+  },
+  {
+    "symbol":"INTA",
+    "name":"Intraco Penta"
+  },
+  {
+    "symbol":"INTD",
+    "name":"Inter Delta"
+  },
+  {
+    "symbol":"INTP",
+    "name":"Indocement Tunggal Prakarsa"
+  },
+  {
+    "symbol":"IPOL",
+    "name":"Indopoly Swakarsa Industry"
+  },
+  {
+    "symbol":"ISAT",
+    "name":"Indosat"
+  },
+  {
+    "symbol":"ISSP",
+    "name":"Steel Pipe Industry of Indonesia"
+  },
+  {
+    "symbol":"ITMA",
+    "name":"Sumber Energi Andalan"
+  },
+  {
+    "symbol":"ITMG",
+    "name":"Indo Tambangraya Megah"
+  },
+  {
+    "symbol":"JAWA",
+    "name":"Jaya Agra Wattie"
+  },
+  {
+    "symbol":"JECC",
+    "name":"Jembo Cable Company"
+  },
+  {
+    "symbol":"JIHD",
+    "name":"Jakarta International Hotels & Development"
+  },
+  {
+    "symbol":"JKON",
+    "name":"Jaya Konstruksi Manggala Prata"
+  },
+  {
+    "symbol":"JPFA",
+    "name":"Japfa Comfeed Indonesia"
+  },
+  {
+    "symbol":"JRPT",
+    "name":"Jaya Real Property"
+  },
+  {
+    "symbol":"JSMR",
+    "name":"Jasa Marga (Persero)"
+  },
+  {
+    "symbol":"JSPT",
+    "name":"Jakarta Setiabudi Internasional"
+  },
+  {
+    "symbol":"JTPE",
+    "name":"Jasuindo Tiga Perkasa"
+  },
+  {
+    "symbol":"KAEF",
+    "name":"Kimia Farma"
+  },
+  {
+    "symbol":"KARW",
+    "name":"Meratus Jasa Prima"
+  },
+  {
+    "symbol":"KBLI",
+    "name":"KMI Wire & Cable"
+  },
+  {
+    "symbol":"KBLM",
+    "name":"Kabelindo Murni"
+  },
+  {
+    "symbol":"KBLV",
+    "name":"First Media"
+  },
+  {
+    "symbol":"KBRI",
+    "name":"Kertas Basuki Rachmat Indonesia"
+  },
+  {
+    "symbol":"KDSI",
+    "name":"Kedawung Setia Industrial"
+  },
+  {
+    "symbol":"KIAS",
+    "name":"Keramika Indonesia Assosiasi"
+  },
+  {
+    "symbol":"KICI",
+    "name":"Kedaung Indah Can"
+  },
+  {
+    "symbol":"KIJA",
+    "name":"Kawasan Industri Jababeka"
+  },
+  {
+    "symbol":"KKGI",
+    "name":"Resource Alam Indonesia"
+  },
+  {
+    "symbol":"KLBF",
+    "name":"Kalbe Farma"
+  },
+  {
+    "symbol":"KOBX",
+    "name":"Kobexindo Tractors"
+  },
+  {
+    "symbol":"KOIN",
+    "name":"Kokoh Inti Arebama"
+  },
+  {
+    "symbol":"KONI",
+    "name":"Perdana Bangun Pusaka"
+  },
+  {
+    "symbol":"KOPI",
+    "name":"Mitra Energi Persada"
+  },
+  {
+    "symbol":"KPIG",
+    "name":"MNC Tourism Indonesia"
+  },
+  {
+    "symbol":"KRAS",
+    "name":"Krakatau Steel (Persero)"
+  },
+  {
+    "symbol":"KREN",
+    "name":"Quantum Clovera Investama"
+  },
+  {
+    "symbol":"LAPD",
+    "name":"Leyand International"
+  },
+  {
+    "symbol":"LCGP",
+    "name":"Eureka Prima Jakarta"
+  },
+  {
+    "symbol":"LEAD",
+    "name":"Logindo Samudramakmur"
+  },
+  {
+    "symbol":"LINK",
+    "name":"Link Net"
+  },
+  {
+    "symbol":"LION",
+    "name":"Lion Metal Works"
+  },
+  {
+    "symbol":"LMAS",
+    "name":"Limas Indonesia Makmur"
+  },
+  {
+    "symbol":"LMPI",
+    "name":"Langgeng Makmur Industri"
+  },
+  {
+    "symbol":"LMSH",
+    "name":"Lionmesh Prima"
+  },
+  {
+    "symbol":"LPCK",
+    "name":"Lippo Cikarang"
+  },
+  {
+    "symbol":"LPGI",
+    "name":"Lippo General Insurance"
+  },
+  {
+    "symbol":"LPIN",
+    "name":"Multi Prima Sejahtera"
+  },
+  {
+    "symbol":"LPKR",
+    "name":"Lippo Karawaci"
+  },
+  {
+    "symbol":"LPLI",
+    "name":"Star Pacific"
+  },
+  {
+    "symbol":"LPPF",
+    "name":"MDS Retailing"
+  },
+  {
+    "symbol":"LPPS",
+    "name":"Lenox Pasifik Investama"
+  },
+  {
+    "symbol":"LRNA",
+    "name":"Eka Sari Lorena Transport"
+  },
+  {
+    "symbol":"LSIP",
+    "name":"PP London Sumatra Indonesia"
+  },
+  {
+    "symbol":"LTLS",
+    "name":"Lautan Luas"
+  },
+  {
+    "symbol":"MAGP",
+    "name":"Multi Agro Gemilang Plantation"
+  },
+  {
+    "symbol":"MAIN",
+    "name":"Malindo Feedmill"
+  },
+  {
+    "symbol":"MAPI",
+    "name":"Mitra Adiperkasa"
+  },
+  {
+    "symbol":"MAYA",
+    "name":"Bank Mayapada Internasional"
+  },
+  {
+    "symbol":"MBAP",
+    "name":"Mitrabara Adiperdana"
+  },
+  {
+    "symbol":"MBSS",
+    "name":"Mitrabahtera Segara Sejati"
+  },
+  {
+    "symbol":"MBTO",
+    "name":"Martina Berto"
+  },
+  {
+    "symbol":"MCOR",
+    "name":"Bank China Construction Bank Indonesia"
+  },
+  {
+    "symbol":"MDIA",
+    "name":"Intermedia Capital"
+  },
+  {
+    "symbol":"MDKA",
+    "name":"Merdeka Copper Gold"
+  },
+  {
+    "symbol":"MDLN",
+    "name":"Modernland Realty"
+  },
+  {
+    "symbol":"MDRN",
+    "name":"Modern Internasional"
+  },
+  {
+    "symbol":"MEDC",
+    "name":"Medco Energi Internasional"
+  },
+  {
+    "symbol":"MEGA",
+    "name":"Bank Mega"
+  },
+  {
+    "symbol":"MERK",
+    "name":"Merck"
+  },
+  {
+    "symbol":"META",
+    "name":"Nusantara Infrastructure"
+  },
+  {
+    "symbol":"MFMI",
+    "name":"Multifiling Mitra Indonesia"
+  },
+  {
+    "symbol":"MGNA",
+    "name":"Magna Investama Mandiri"
+  },
+  {
+    "symbol":"MICE",
+    "name":"Multi Indocitra"
+  },
+  {
+    "symbol":"MIDI",
+    "name":"Midi Utama Indonesia"
+  },
+  {
+    "symbol":"MIKA",
+    "name":"Mitra Keluarga Karyasehat"
+  },
+  {
+    "symbol":"MIRA",
+    "name":"Mitra International Resources"
+  },
+  {
+    "symbol":"MITI",
+    "name":"Mitra Investindo"
+  },
+  {
+    "symbol":"MKPI",
+    "name":"Metropolitan Kentjana"
+  },
+  {
+    "symbol":"MLBI",
+    "name":"Multi Bintang Indonesia"
+  },
+  {
+    "symbol":"MLIA",
+    "name":"Mulia Industrindo"
+  },
+  {
+    "symbol":"MLPL",
+    "name":"Multipolar"
+  },
+  {
+    "symbol":"MLPT",
+    "name":"Multipolar Technology"
+  },
+  {
+    "symbol":"MMLP",
+    "name":"Mega Manunggal Property"
+  },
+  {
+    "symbol":"MNCN",
+    "name":"Media Nusantara Citra"
+  },
+  {
+    "symbol":"MPMX",
+    "name":"Mitra Pinasthika Mustika"
+  },
+  {
+    "symbol":"MPPA",
+    "name":"Matahari Putra Prima"
+  },
+  {
+    "symbol":"MRAT",
+    "name":"Mustika Ratu"
+  },
+  {
+    "symbol":"MREI",
+    "name":"Maskapai Reasuransi Indonesia"
+  },
+  {
+    "symbol":"MSKY",
+    "name":"MNC Sky Vision"
+  },
+  {
+    "symbol":"MTDL",
+    "name":"Metrodata Electronics"
+  },
+  {
+    "symbol":"MTFN",
+    "name":"Capitalinc Investment"
+  },
+  {
+    "symbol":"MTLA",
+    "name":"Metropolitan Land"
+  },
+  {
+    "symbol":"MTSM",
+    "name":"Metro Realty"
+  },
+  {
+    "symbol":"MYOH",
+    "name":"Samindo Resources"
+  },
+  {
+    "symbol":"MYOR",
+    "name":"Mayora Indah"
+  },
+  {
+    "symbol":"MYTX",
+    "name":"Asia Pacific Investama"
+  },
+  {
+    "symbol":"NELY",
+    "name":"Pelayaran Nelly Dwi Putri"
+  },
+  {
+    "symbol":"NIKL",
+    "name":"Pelat Timah Nusantara"
+  },
+  {
+    "symbol":"NIRO",
+    "name":"City Retail Developments"
+  },
+  {
+    "symbol":"NISP",
+    "name":"Bank OCBC NISP"
+  },
+  {
+    "symbol":"NOBU",
+    "name":"Bank Nationalnobu"
+  },
+  {
+    "symbol":"NRCA",
+    "name":"Nusa Raya Cipta"
+  },
+  {
+    "symbol":"OCAP",
+    "name":"Onix Capital"
+  },
+  {
+    "symbol":"OKAS",
+    "name":"Ancora Indonesia Resources"
+  },
+  {
+    "symbol":"OMRE",
+    "name":"Indonesia Prima Property"
+  },
+  {
+    "symbol":"PADI",
+    "name":"Minna Padi Investama Sekuritas"
+  },
+  {
+    "symbol":"PALM",
+    "name":"Provident Investasi Bersama Tb"
+  },
+  {
+    "symbol":"PANR",
+    "name":"Panorama Sentrawisata"
+  },
+  {
+    "symbol":"PANS",
+    "name":"Panin Sekuritas"
+  },
+  {
+    "symbol":"PBRX",
+    "name":"Pan Brothers"
+  },
+  {
+    "symbol":"PDES",
+    "name":"Destinasi Tirta Nusantara"
+  },
+  {
+    "symbol":"PEGE",
+    "name":"Panca Global Kapital"
+  },
+  {
+    "symbol":"PGAS",
+    "name":"Perusahaan Gas Negara (Persero)"
+  },
+  {
+    "symbol":"PGLI",
+    "name":"Pembangunan Graha Lestari Indah"
+  },
+  {
+    "symbol":"PICO",
+    "name":"Pelangi Indah Canindo"
+  },
+  {
+    "symbol":"PJAA",
+    "name":"Pembangunan Jaya Ancol"
+  },
+  {
+    "symbol":"PKPK",
+    "name":"Paragon Karya Perkasa"
+  },
+  {
+    "symbol":"PLAS",
+    "name":"Polaris Investama"
+  },
+  {
+    "symbol":"PLIN",
+    "name":"Plaza Indonesia Realty"
+  },
+  {
+    "symbol":"PNBN",
+    "name":"Bank Pan Indonesia"
+  },
+  {
+    "symbol":"PNBS",
+    "name":"Bank Panin Dubai Syariah"
+  },
+  {
+    "symbol":"PNIN",
+    "name":"Paninvest"
+  },
+  {
+    "symbol":"PNLF",
+    "name":"Panin Financial"
+  },
+  {
+    "symbol":"PSAB",
+    "name":"J Resources Asia Pasifik"
+  },
+  {
+    "symbol":"PSDN",
+    "name":"Prasidha Aneka Niaga"
+  },
+  {
+    "symbol":"PSKT",
+    "name":"Red Planet Indonesia"
+  },
+  {
+    "symbol":"PTBA",
+    "name":"Bukit Asam (Persero)"
+  },
+  {
+    "symbol":"PTIS",
+    "name":"Indo Straits"
+  },
+  {
+    "symbol":"PTPP",
+    "name":"PP (Persero)"
+  },
+  {
+    "symbol":"PTRO",
+    "name":"Petrosea"
+  },
+  {
+    "symbol":"PTSN",
+    "name":"Sat Nusapersada"
+  },
+  {
+    "symbol":"PTSP",
+    "name":"Pioneerindo Gourmet International"
+  },
+  {
+    "symbol":"PUDP",
+    "name":"Pudjiadi Prestige"
+  },
+  {
+    "symbol":"PWON",
+    "name":"Pakuwon Jati"
+  },
+  {
+    "symbol":"PYFA",
+    "name":"Pyridam Farma"
+  },
+  {
+    "symbol":"RAJA",
+    "name":"Rukun Raharja"
+  },
+  {
+    "symbol":"RALS",
+    "name":"Ramayana Lestari Sentosa"
+  },
+  {
+    "symbol":"RANC",
+    "name":"Supra Boga Lestari"
+  },
+  {
+    "symbol":"RBMS",
+    "name":"Ristia Bintang Mahkotasejati"
+  },
+  {
+    "symbol":"RDTX",
+    "name":"Roda Vivatex"
+  },
+  {
+    "symbol":"RELI",
+    "name":"Reliance Sekuritas Indonesia"
+  },
+  {
+    "symbol":"RICY",
+    "name":"Ricky Putra Globalindo"
+  },
+  {
+    "symbol":"RIGS",
+    "name":"Rig Tenders Indonesia"
+  },
+  {
+    "symbol":"RIMO",
+    "name":"Rimo International Lestari"
+  },
+  {
+    "symbol":"RODA",
+    "name":"Pikko Land Development"
+  },
+  {
+    "symbol":"ROTI",
+    "name":"Nippon Indosari Corpindo"
+  },
+  {
+    "symbol":"RUIS",
+    "name":"Radiant Utama Interinsco"
+  },
+  {
+    "symbol":"SAFE",
+    "name":"Steady Safe"
+  },
+  {
+    "symbol":"SAME",
+    "name":"Sarana Meditama Metropolitan"
+  },
+  {
+    "symbol":"SCCO",
+    "name":"Supreme Cable Manufacturing & Commerce"
+  },
+  {
+    "symbol":"SCMA",
+    "name":"Surya Citra Media"
+  },
+  {
+    "symbol":"SCPI",
+    "name":"Organon Pharma Indonesia"
+  },
+  {
+    "symbol":"SDMU",
+    "name":"Sidomulyo Selaras"
+  },
+  {
+    "symbol":"SDPC",
+    "name":"Millennium Pharmacon Internati"
+  },
+  {
+    "symbol":"SDRA",
+    "name":"Bank Woori Saudara Indonesia 1906"
+  },
+  {
+    "symbol":"SGRO",
+    "name":"Prime Agri Resources"
+  },
+  {
+    "symbol":"SHID",
+    "name":"Hotel Sahid Jaya International"
+  },
+  {
+    "symbol":"SIDO",
+    "name":"Industri Jamu dan Farmasi Sido"
+  },
+  {
+    "symbol":"SILO",
+    "name":"Siloam International Hospitals"
+  },
+  {
+    "symbol":"SIMA",
+    "name":"Siwani Makmur"
+  },
+  {
+    "symbol":"SIMP",
+    "name":"Salim Ivomas Pratama"
+  },
+  {
+    "symbol":"SIPD",
+    "name":"Sreeya Sewu Indonesia"
+  },
+  {
+    "symbol":"SKBM",
+    "name":"Sekar Bumi"
+  },
+  {
+    "symbol":"SKLT",
+    "name":"Sekar Laut"
+  },
+  {
+    "symbol":"SKYB",
+    "name":"Northcliff Citranusa Indonesia"
+  },
+  {
+    "symbol":"SMAR",
+    "name":"Sinar Mas Agro Resources and Technology"
+  },
+  {
+    "symbol":"SMBR",
+    "name":"Semen Baturaja (Persero)"
+  },
+  {
+    "symbol":"SMCB",
+    "name":"Solusi Bangun Indonesia"
+  },
+  {
+    "symbol":"SMDM",
+    "name":"Suryamas Dutamakmur"
+  },
+  {
+    "symbol":"SMDR",
+    "name":"Samudera Indonesia "
+  },
+  {
+    "symbol":"SMGR",
+    "name":"Semen Indonesia (Persero)"
+  },
+  {
+    "symbol":"SMMA",
+    "name":"Sinarmas Multiartha"
+  },
+  {
+    "symbol":"SMMT",
+    "name":"Golden Eagle Energy"
+  },
+  {
+    "symbol":"SMRA",
+    "name":"Summarecon Agung"
+  },
+  {
+    "symbol":"SMRU",
+    "name":"SMR Utama"
+  },
+  {
+    "symbol":"SMSM",
+    "name":"Selamat Sempurna"
+  },
+  {
+    "symbol":"SOCI",
+    "name":"Soechi Lines"
+  },
+  {
+    "symbol":"SONA",
+    "name":"Sona Topas Tourism Industry"
+  },
+  {
+    "symbol":"SPMA",
+    "name":"Suparma"
+  },
+  {
+    "symbol":"SQMI",
+    "name":"Wilton Makmur Indonesia"
+  },
+  {
+    "symbol":"SRAJ",
+    "name":"Sejahteraraya Anugrahjaya"
+  },
+  {
+    "symbol":"SRIL",
+    "name":"Sri Rejeki Isman"
+  },
+  {
+    "symbol":"SRSN",
+    "name":"Indo Acidatama"
+  },
+  {
+    "symbol":"SRTG",
+    "name":"Saratoga Investama Sedaya"
+  },
+  {
+    "symbol":"SSIA",
+    "name":"Surya Semesta Internusa"
+  },
+  {
+    "symbol":"SSMS",
+    "name":"Sawit Sumbermas Sarana"
+  },
+  {
+    "symbol":"SSTM",
+    "name":"Sunson Textile Manufacture"
+  },
+  {
+    "symbol":"STAR",
+    "name":"Calculus Global Ventures"
+  },
+  {
+    "symbol":"STTP",
+    "name":"Siantar Top"
+  },
+  {
+    "symbol":"SUGI",
+    "name":"Sugih Energy"
+  },
+  {
+    "symbol":"SULI",
+    "name":"SLJ Global"
+  },
+  {
+    "symbol":"SUPR",
+    "name":"Solusi Tunas Pratama"
+  },
+  {
+    "symbol":"TALF",
+    "name":"Tunas Alfin"
+  },
+  {
+    "symbol":"TARA",
+    "name":"Agung Semesta Sejahtera"
+  },
+  {
+    "symbol":"TAXI",
+    "name":"Express Transindo Utama"
+  },
+  {
+    "symbol":"TBIG",
+    "name":"Tower Bersama Infrastructure"
+  },
+  {
+    "symbol":"TBLA",
+    "name":"Tunas Baru Lampung"
+  },
+  {
+    "symbol":"TBMS",
+    "name":"Tembaga Mulia Semanan"
+  },
+  {
+    "symbol":"TCID",
+    "name":"Mandom Indonesia"
+  },
+  {
+    "symbol":"TELE",
+    "name":"Omni Inovasi Indonesia"
+  },
+  {
+    "symbol":"TFCO",
+    "name":"Tifico Fiber Indonesia"
+  },
+  {
+    "symbol":"TGKA",
+    "name":"Tigaraksa Satria"
+  },
+  {
+    "symbol":"TIFA",
+    "name":"KDB Tifa Finance"
+  },
+  {
+    "symbol":"TINS",
+    "name":"Timah"
+  },
+  {
+    "symbol":"TIRA",
+    "name":"Tira Austenite"
+  },
+  {
+    "symbol":"TIRT",
+    "name":"Tirta Mahakam Resources"
+  },
+  {
+    "symbol":"TKIM",
+    "name":"Pabrik Kertas Tjiwi Kimia"
+  },
+  {
+    "symbol":"TLKM",
+    "name":"Telkom Indonesia (Persero)"
+  },
+  {
+    "symbol":"TMAS",
+    "name":"Temas"
+  },
+  {
+    "symbol":"TMPO",
+    "name":"Tempo Intimedia"
+  },
+  {
+    "symbol":"TOBA",
+    "name":"TBS Energi Utama"
+  },
+  {
+    "symbol":"TOTL",
+    "name":"Total Bangun Persada"
+  },
+  {
+    "symbol":"TOTO",
+    "name":"Surya Toto Indonesia"
+  },
+  {
+    "symbol":"TOWR",
+    "name":"Sarana Menara Nusantara"
+  },
+  {
+    "symbol":"TPIA",
+    "name":"Chandra Asri Pacific"
+  },
+  {
+    "symbol":"TPMA",
+    "name":"Trans Power Marine"
+  },
+  {
+    "symbol":"TRAM",
+    "name":"Trada Alam Minera"
+  },
+  {
+    "symbol":"TRIL",
+    "name":"Triwira Insanlestari"
+  },
+  {
+    "symbol":"TRIM",
+    "name":"Trimegah Sekuritas Indonesia"
+  },
+  {
+    "symbol":"TRIO",
+    "name":"Trikomsel Oke"
+  },
+  {
+    "symbol":"TRIS",
+    "name":"Trisula International"
+  },
+  {
+    "symbol":"TRST",
+    "name":"Trias Sentosa"
+  },
+  {
+    "symbol":"TRUS",
+    "name":"Trust Finance Indonesia"
+  },
+  {
+    "symbol":"TSPC",
+    "name":"Tempo Scan Pacific"
+  },
+  {
+    "symbol":"ULTJ",
+    "name":"Ultrajaya Milk Industry & Trading Company"
+  },
+  {
+    "symbol":"UNIC",
+    "name":"Unggul Indah Cahaya"
+  },
+  {
+    "symbol":"UNIT",
+    "name":"Nusantara Inti Corpora"
+  },
+  {
+    "symbol":"UNSP",
+    "name":"Bakrie Sumatera Plantations"
+  },
+  {
+    "symbol":"UNTR",
+    "name":"United Tractors"
+  },
+  {
+    "symbol":"UNVR",
+    "name":"Unilever Indonesia"
+  },
+  {
+    "symbol":"VICO",
+    "name":"Victoria Investama"
+  },
+  {
+    "symbol":"VINS",
+    "name":"Victoria Insurance"
+  },
+  {
+    "symbol":"VIVA",
+    "name":"Visi Media Asia"
+  },
+  {
+    "symbol":"VOKS",
+    "name":"Voksel Electric"
+  },
+  {
+    "symbol":"VRNA",
+    "name":"Mizuho Leasing Indonesia"
+  },
+  {
+    "symbol":"WAPO",
+    "name":"Wahana Pronatural"
+  },
+  {
+    "symbol":"WEHA",
+    "name":"WEHA Transportasi Indonesia"
+  },
+  {
+    "symbol":"WICO",
+    "name":"Wicaksana Overseas Internation"
+  },
+  {
+    "symbol":"WIIM",
+    "name":"Wismilak Inti Makmur"
+  },
+  {
+    "symbol":"WIKA",
+    "name":"Wijaya Karya (Persero)"
+  },
+  {
+    "symbol":"WINS",
+    "name":"Wintermar Offshore Marine"
+  },
+  {
+    "symbol":"WOMF",
+    "name":"Wahana Ottomitra Multiartha"
+  },
+  {
+    "symbol":"WSKT",
+    "name":"Waskita Karya (Persero)"
+  },
+  {
+    "symbol":"WTON",
+    "name":"Wijaya Karya Beton"
+  },
+  {
+    "symbol":"YPAS",
+    "name":"Yanaprima Hastapersada"
+  },
+  {
+    "symbol":"YULE",
+    "name":"Yulie Sekuritas Indonesia"
+  },
+  {
+    "symbol":"ZBRA",
+    "name":"Dosni Roha Indonesia"
+  },
+  {
+    "symbol":"SHIP",
+    "name":"Sillo Maritime Perdana"
+  },
+  {
+    "symbol":"CASA",
+    "name":"Capital Financial Indonesia"
+  },
+  {
+    "symbol":"DAYA",
+    "name":"Duta Intidaya"
+  },
+  {
+    "symbol":"DPUM",
+    "name":"Dua Putra Utama Makmur"
+  },
+  {
+    "symbol":"IDPR",
+    "name":"Indonesia Pondasi Raya"
+  },
+  {
+    "symbol":"JGLE",
+    "name":"Graha Andrasentra Propertindo"
+  },
+  {
+    "symbol":"KINO",
+    "name":"Kino Indonesia"
+  },
+  {
+    "symbol":"MARI",
+    "name":"Mahaka Radio Integra"
+  },
+  {
+    "symbol":"MKNT",
+    "name":"Mitra Komunikasi Nusantara"
+  },
+  {
+    "symbol":"MTRA",
+    "name":"Mitra Pemuda"
+  },
+  {
+    "symbol":"OASA",
+    "name":"Maharaksa Biru Energi"
+  },
+  {
+    "symbol":"POWR",
+    "name":"Cikarang Listrindo"
+  },
+  {
+    "symbol":"INCF",
+    "name":"Indo Komoditi Korpora"
+  },
+  {
+    "symbol":"WSBP",
+    "name":"Waskita Beton Precast"
+  },
+  {
+    "symbol":"PBSA",
+    "name":"Paramita Bangun Sarana"
+  },
+  {
+    "symbol":"PRDA",
+    "name":"Prodia Widyahusada"
+  },
+  {
+    "symbol":"BOGA",
+    "name":"Apollo Global Interactive"
+  },
+  {
+    "symbol":"BRIS",
+    "name":"Bank Syariah Indonesia (Persero)"
+  },
+  {
+    "symbol":"PORT",
+    "name":"Nusantara Pelabuhan Handal"
+  },
+  {
+    "symbol":"CARS",
+    "name":"Industri dan Perdagangan Bintraco Dharma"
+  },
+  {
+    "symbol":"MINA",
+    "name":"Sanurhasta Mitra"
+  },
+  {
+    "symbol":"CLEO",
+    "name":"Sariguna Primatirta"
+  },
+  {
+    "symbol":"TAMU",
+    "name":"Pelayaran Tamarin Samudra"
+  },
+  {
+    "symbol":"CSIS",
+    "name":"Cahayasakti Investindo Sukses"
+  },
+  {
+    "symbol":"TGRA",
+    "name":"Terregra Asia Energy"
+  },
+  {
+    "symbol":"FIRE",
+    "name":"Alfa Energi Investama"
+  },
+  {
+    "symbol":"TOPS",
+    "name":"Totalindo Eka Persada"
+  },
+  {
+    "symbol":"KMTR",
+    "name":"Kirana Megatara"
+  },
+  {
+    "symbol":"ARMY",
+    "name":"Armidian Karyatama"
+  },
+  {
+    "symbol":"MAPB",
+    "name":"MAP Boga Adiperkasa"
+  },
+  {
+    "symbol":"WOOD",
+    "name":"Integra Indocabinet"
+  },
+  {
+    "symbol":"HRTA",
+    "name":"Hartadinata Abadi"
+  },
+  {
+    "symbol":"MABA",
+    "name":"Marga Abhinaya Abadi"
+  },
+  {
+    "symbol":"HOKI",
+    "name":"Buyung Poetra Sembada"
+  },
+  {
+    "symbol":"MPOW",
+    "name":"Megapower Makmur"
+  },
+  {
+    "symbol":"MARK",
+    "name":"Mark Dynamics Indonesia"
+  },
+  {
+    "symbol":"NASA",
+    "name":"Andalan Perkasa Abadi"
+  },
+  {
+    "symbol":"MDKI",
+    "name":"Emdeki Utama"
+  },
+  {
+    "symbol":"BELL",
+    "name":"Trisula Textile Industries"
+  },
+  {
+    "symbol":"KIOS",
+    "name":"Kioson Komersial Indonesia"
+  },
+  {
+    "symbol":"GMFI",
+    "name":"Garuda Maintenance Facility Aero Asia"
+  },
+  {
+    "symbol":"MTWI",
+    "name":"Malacca Trust Wuwungan Insurance"
+  },
+  {
+    "symbol":"ZINC",
+    "name":"Kapuas Prima Coal"
+  },
+  {
+    "symbol":"MCAS",
+    "name":"M Cash Integrasi"
+  },
+  {
+    "symbol":"PPRE",
+    "name":"PP Presisi"
+  },
+  {
+    "symbol":"WEGE",
+    "name":"Wijaya Karya Bangunan Gedung"
+  },
+  {
+    "symbol":"PSSI",
+    "name":"IMC Pelita Logistik"
+  },
+  {
+    "symbol":"MORA",
+    "name":"Ekamas Mora Republik"
+  },
+  {
+    "symbol":"DWGL",
+    "name":"Dwi Guna Laksana"
+  },
+  {
+    "symbol":"PBID",
+    "name":"Panca Budi Idaman"
+  },
+  {
+    "symbol":"JMAS",
+    "name":"Asuransi Jiwa Syariah Jasa Mitra Abadi"
+  },
+  {
+    "symbol":"CAMP",
+    "name":"Campina Ice Cream Industry"
+  },
+  {
+    "symbol":"IPCM",
+    "name":"Jasa Armada Indonesia"
+  },
+  {
+    "symbol":"PCAR",
+    "name":"Prima Cakrawala Abadi"
+  },
+  {
+    "symbol":"LCKM",
+    "name":"LCK Global Kedaton"
+  },
+  {
+    "symbol":"BOSS",
+    "name":"Borneo Olah Sarana Sukses"
+  },
+  {
+    "symbol":"HELI",
+    "name":"Jaya Trishindo"
+  },
+  {
+    "symbol":"JSKY",
+    "name":"Sky Energy Indonesia"
+  },
+  {
+    "symbol":"INPS",
+    "name":"Indah Prakasa Sentosa"
+  },
+  {
+    "symbol":"GHON",
+    "name":"Gihon Telekomunikasi Indonesia"
+  },
+  {
+    "symbol":"TDPM",
+    "name":"Tianrong Chemicals Industry"
+  },
+  {
+    "symbol":"DFAM",
+    "name":"Dafam Property Indonesia"
+  },
+  {
+    "symbol":"NICK",
+    "name":"Charnic Capital"
+  },
+  {
+    "symbol":"BTPS",
+    "name":"Bank BTPN Syariah"
+  },
+  {
+    "symbol":"SPTO",
+    "name":"Surya Pertiwi"
+  },
+  {
+    "symbol":"PRIM",
+    "name":"Royal Prima"
+  },
+  {
+    "symbol":"HEAL",
+    "name":"Medikaloka Hermina"
+  },
+  {
+    "symbol":"TRUK",
+    "name":"Guna Timur Raya"
+  },
+  {
+    "symbol":"PZZA",
+    "name":"Sarimelati Kencana"
+  },
+  {
+    "symbol":"TUGU",
+    "name":"Asuransi Tugu Pratama Indonesia"
+  },
+  {
+    "symbol":"MSIN",
+    "name":"MNC Digital Entertainment"
+  },
+  {
+    "symbol":"SWAT",
+    "name":"Sriwahana Adityakarta"
+  },
+  {
+    "symbol":"TNCA",
+    "name":"Trimuda Nuansa Citra"
+  },
+  {
+    "symbol":"MAPA",
+    "name":"Map Aktif Adiperkasa"
+  },
+  {
+    "symbol":"TCPI",
+    "name":"Transcoal Pacific"
+  },
+  {
+    "symbol":"IPCC",
+    "name":"Indonesia Kendaraan Terminal"
+  },
+  {
+    "symbol":"RISE",
+    "name":"Jaya Sukses Makmur Sentosa"
+  },
+  {
+    "symbol":"BPTR",
+    "name":"Batavia Prosperindo Trans"
+  },
+  {
+    "symbol":"POLL",
+    "name":"Pollux Properties Indonesia"
+  },
+  {
+    "symbol":"NFCX",
+    "name":"NFC Indonesia"
+  },
+  {
+    "symbol":"MGRO",
+    "name":"Mahkota Group"
+  },
+  {
+    "symbol":"NUSA",
+    "name":"Sinergi Megah Internusa"
+  },
+  {
+    "symbol":"FILM",
+    "name":"MD Entertainment"
+  },
+  {
+    "symbol":"ANDI",
+    "name":"Andira Agro"
+  },
+  {
+    "symbol":"LAND",
+    "name":"Trimitra Propertindo"
+  },
+  {
+    "symbol":"MOLI",
+    "name":"Madusari Murni Indah"
+  },
+  {
+    "symbol":"PANI",
+    "name":"Pantai Indah Kapuk Dua"
+  },
+  {
+    "symbol":"DIGI",
+    "name":"Arkadia Digital Media"
+  },
+  {
+    "symbol":"CITY",
+    "name":"Natura City Developments"
+  },
+  {
+    "symbol":"SAPX",
+    "name":"Satria Antaran Prima"
+  },
+  {
+    "symbol":"SURE",
+    "name":"Super Energy"
+  },
+  {
+    "symbol":"HKMU",
+    "name":"HK Metals Utama"
+  },
+  {
+    "symbol":"MPRO",
+    "name":"Maha Properti Indonesia"
+  },
+  {
+    "symbol":"DUCK",
+    "name":"Jaya Bersama Indo"
+  },
+  {
+    "symbol":"GOOD",
+    "name":"Garudafood Putra Putri Jaya"
+  },
+  {
+    "symbol":"SKRN",
+    "name":"Superkrane Mitra Utama"
+  },
+  {
+    "symbol":"YELO",
+    "name":"Yelooo Integra Datanet"
+  },
+  {
+    "symbol":"CAKK",
+    "name":"Cahayaputra Asa Keramik"
+  },
+  {
+    "symbol":"SATU",
+    "name":"Kota Satu Properti"
+  },
+  {
+    "symbol":"SOSS",
+    "name":"Shield On Service"
+  },
+  {
+    "symbol":"DEAL",
+    "name":"Dewata Freightinternational"
+  },
+  {
+    "symbol":"POLA",
+    "name":"Pool Advista Finance"
+  },
+  {
+    "symbol":"DIVA",
+    "name":"Distribusi Voucher Nusantara"
+  },
+  {
+    "symbol":"LUCK",
+    "name":"Sentral Mitra Informatika"
+  },
+  {
+    "symbol":"URBN",
+    "name":"Urban Jakarta Propertindo"
+  },
+  {
+    "symbol":"SOTS",
+    "name":"Satria Mega Kencana"
+  },
+  {
+    "symbol":"ZONE",
+    "name":"Mega Perintis"
+  },
+  {
+    "symbol":"PEHA",
+    "name":"Phapros"
+  },
+  {
+    "symbol":"FOOD",
+    "name":"Sentra Food Indonesia"
+  },
+  {
+    "symbol":"BEEF",
+    "name":"Estika Tata Tiara"
+  },
+  {
+    "symbol":"POLI",
+    "name":"Pollux Hotels Group"
+  },
+  {
+    "symbol":"CLAY",
+    "name":"Citra Putra Realty"
+  },
+  {
+    "symbol":"NATO",
+    "name":"Olympus Strategic Indonesia"
+  },
+  {
+    "symbol":"JAYA",
+    "name":"Armada Berjaya Trans"
+  },
+  {
+    "symbol":"COCO",
+    "name":"Wahana Interfood Nusantara"
+  },
+  {
+    "symbol":"MTPS",
+    "name":"Meta Epsi"
+  },
+  {
+    "symbol":"CPRI",
+    "name":"Capri Nusa Satu Properti"
+  },
+  {
+    "symbol":"HRME",
+    "name":"Menteng Heritage Realty"
+  },
+  {
+    "symbol":"POSA",
+    "name":"Bliss Properti Indonesia"
+  },
+  {
+    "symbol":"JAST",
+    "name":"Jasnita Telekomindo"
+  },
+  {
+    "symbol":"FITT",
+    "name":"Hotel Fitra International"
+  },
+  {
+    "symbol":"BOLA",
+    "name":"Bali Bintang Sejahtera"
+  },
+  {
+    "symbol":"CCSI",
+    "name":"Communication Cable Systems Indonesia"
+  },
+  {
+    "symbol":"SFAN",
+    "name":"Surya Fajar Capital"
+  },
+  {
+    "symbol":"POLU",
+    "name":"Golden Flower"
+  },
+  {
+    "symbol":"KJEN",
+    "name":"Krida Jaringan Nusantara"
+  },
+  {
+    "symbol":"KAYU",
+    "name":"Darmi Bersaudara"
+  },
+  {
+    "symbol":"ITIC",
+    "name":"Indonesian Tobacco"
+  },
+  {
+    "symbol":"PAMG",
+    "name":"Bima Sakti Pertiwi"
+  },
+  {
+    "symbol":"IPTV",
+    "name":"MNC Vision Networks"
+  },
+  {
+    "symbol":"BLUE",
+    "name":"Berkah Prima Perkasa"
+  },
+  {
+    "symbol":"ENVY",
+    "name":"Envy Technologies Indonesia"
+  },
+  {
+    "symbol":"EAST",
+    "name":"Eastparc Hotel"
+  },
+  {
+    "symbol":"LIFE",
+    "name":"MSIG Life Insurance Indonesia"
+  },
+  {
+    "symbol":"FUJI",
+    "name":"Fuji Finance Indonesia"
+  },
+  {
+    "symbol":"KOTA",
+    "name":"DMS Propertindo"
+  },
+  {
+    "symbol":"INOV",
+    "name":"Inocycle Technology Group"
+  },
+  {
+    "symbol":"ARKA",
+    "name":"Arkha Jayanti Persada"
+  },
+  {
+    "symbol":"SMKL",
+    "name":"Satyamitra Kemas Lestari"
+  },
+  {
+    "symbol":"HDIT",
+    "name":"Hensel Davest Indonesia"
+  },
+  {
+    "symbol":"KEEN",
+    "name":"Kencana Energi Lestari"
+  },
+  {
+    "symbol":"BAPI",
+    "name":"Bhakti Agung Propertindo"
+  },
+  {
+    "symbol":"TFAS",
+    "name":"Telefast Indonesia"
+  },
+  {
+    "symbol":"GGRP",
+    "name":"Gunung Raja Paksi"
+  },
+  {
+    "symbol":"OPMS",
+    "name":"Optima Prima Metal Sinergi"
+  },
+  {
+    "symbol":"NZIA",
+    "name":"Nusantara Almazia"
+  },
+  {
+    "symbol":"SLIS",
+    "name":"Gaya Abadi Sempurna"
+  },
+  {
+    "symbol":"PURE",
+    "name":"Trinitan Metals and Minerals"
+  },
+  {
+    "symbol":"IRRA",
+    "name":"Itama Ranoraya"
+  },
+  {
+    "symbol":"DMMX",
+    "name":"Digital Mediatama Maxima"
+  },
+  {
+    "symbol":"SINI",
+    "name":"Singaraja Putra"
+  },
+  {
+    "symbol":"WOWS",
+    "name":"Ginting Jaya Energi"
+  },
+  {
+    "symbol":"ESIP",
+    "name":"Sinergi Inti Plastindo"
+  },
+  {
+    "symbol":"TEBE",
+    "name":"Dana Brata Luhur"
+  },
+  {
+    "symbol":"KEJU",
+    "name":"Mulia Boga Raya"
+  },
+  {
+    "symbol":"PSGO",
+    "name":"Palma Serasih"
+  },
+  {
+    "symbol":"AGAR",
+    "name":"Asia Sejahtera Mina"
+  },
+  {
+    "symbol":"IFSH",
+    "name":"Ifishdeco"
+  },
+  {
+    "symbol":"REAL",
+    "name":"Repower Asia Indonesia"
+  },
+  {
+    "symbol":"IFII",
+    "name":"Indonesia Fibreboard Industry"
+  },
+  {
+    "symbol":"PMJS",
+    "name":"Putra Mandiri Jembar"
+  },
+  {
+    "symbol":"UCID",
+    "name":"Uni-Charm Indonesia"
+  },
+  {
+    "symbol":"GLVA",
+    "name":"Galva Technologies"
+  },
+  {
+    "symbol":"PGJO",
+    "name":"Bahtera Bumi Raya"
+  },
+  {
+    "symbol":"AMAR",
+    "name":"Bank Amar Indonesia"
+  },
+  {
+    "symbol":"CSRA",
+    "name":"Cisadane Sawit Raya"
+  },
+  {
+    "symbol":"INDO",
+    "name":"Royalindo Investa Wijaya"
+  },
+  {
+    "symbol":"AMOR",
+    "name":"Ashmore Asset Management Indonesia"
+  },
+  {
+    "symbol":"TRIN",
+    "name":"Perintis Triniti Properti"
+  },
+  {
+    "symbol":"DMND",
+    "name":"Diamond Food Indonesia"
+  },
+  {
+    "symbol":"PURA",
+    "name":"Putra Rajawali Kencana"
+  },
+  {
+    "symbol":"PTPW",
+    "name":"Pratama Widya"
+  },
+  {
+    "symbol":"TAMA",
+    "name":"Lancartama Sejati"
+  },
+  {
+    "symbol":"IKAN",
+    "name":"Era Mandiri Cemerlang"
+  },
+  {
+    "symbol":"SAMF",
+    "name":"Saraswanti Anugerah Makmur"
+  },
+  {
+    "symbol":"SBAT",
+    "name":"Sejahtera Bintang Abadi Textil"
+  },
+  {
+    "symbol":"KBAG",
+    "name":"Karya Bersama Anugerah"
+  },
+  {
+    "symbol":"CBMF",
+    "name":"Cahaya Bintang Medan"
+  },
+  {
+    "symbol":"RONY",
+    "name":"Aracord Nusantara Group"
+  },
+  {
+    "symbol":"CSMI",
+    "name":"Cipta Selera Murni"
+  },
+  {
+    "symbol":"BBSS",
+    "name":"Bumi Benowo Sukses Sejahtera"
+  },
+  {
+    "symbol":"BHAT",
+    "name":"Bhakti Multi Artha"
+  },
+  {
+    "symbol":"CASH",
+    "name":"Cashlez Worldwide Indonesia"
+  },
+  {
+    "symbol":"TECH",
+    "name":"Indosterling Technomedia"
+  },
+  {
+    "symbol":"EPAC",
+    "name":"Megalestari Epack Sentosaraya"
+  },
+  {
+    "symbol":"UANG",
+    "name":"Pakuan"
+  },
+  {
+    "symbol":"PGUN",
+    "name":"Pradiksi Gunatama"
+  },
+  {
+    "symbol":"SOFA",
+    "name":"Solusi Environment Asia"
+  },
+  {
+    "symbol":"PPGL",
+    "name":"Prima Globalindo Logistik"
+  },
+  {
+    "symbol":"TOYS",
+    "name":"Sunindo Adipersada"
+  },
+  {
+    "symbol":"SGER",
+    "name":"Sumber Global Energy"
+  },
+  {
+    "symbol":"TRJA",
+    "name":"Transkon Jaya"
+  },
+  {
+    "symbol":"PNGO",
+    "name":"Pinago Utama"
+  },
+  {
+    "symbol":"SCNP",
+    "name":"Selaras Citra Nusantara Perkas"
+  },
+  {
+    "symbol":"BBSI",
+    "name":"Krom Bank Indonesia"
+  },
+  {
+    "symbol":"KMDS",
+    "name":"Kurniamitra Duta Sentosa"
+  },
+  {
+    "symbol":"PURI",
+    "name":"Puri Global Sukses"
+  },
+  {
+    "symbol":"SOHO",
+    "name":"Soho Global Health"
+  },
+  {
+    "symbol":"HOMI",
+    "name":"Grand House Mulia"
+  },
+  {
+    "symbol":"ROCK",
+    "name":"Rockfields Properti Indonesia"
+  },
+  {
+    "symbol":"ENZO",
+    "name":"Morenzo Abadi Perkasa"
+  },
+  {
+    "symbol":"PLAN",
+    "name":"Planet Properindo Jaya"
+  },
+  {
+    "symbol":"PTDU",
+    "name":"Djasa Ubersakti"
+  },
+  {
+    "symbol":"ATAP",
+    "name":"Trimitra Prawara Goldland"
+  },
+  {
+    "symbol":"VICI",
+    "name":"Victoria Care Indonesia"
+  },
+  {
+    "symbol":"PMMP",
+    "name":"Panca Mitra Multiperdana"
+  },
+  {
+    "symbol":"BANK",
+    "name":"Bank Aladin Syariah"
+  },
+  {
+    "symbol":"WMUU",
+    "name":"Widodo Makmur Unggas"
+  },
+  {
+    "symbol":"EDGE",
+    "name":"Indointernet"
+  },
+  {
+    "symbol":"UNIQ",
+    "name":"Ulima Nitra"
+  },
+  {
+    "symbol":"BEBS",
+    "name":"Berkah Beton Sadaya"
+  },
+  {
+    "symbol":"SNLK",
+    "name":"Sunter Lakeside Hotel"
+  },
+  {
+    "symbol":"ZYRX",
+    "name":"Zyrexindo Mandiri Buana"
+  },
+  {
+    "symbol":"LFLO",
+    "name":"Imago Mulia Persada"
+  },
+  {
+    "symbol":"FIMP",
+    "name":"Fimperkasa Utama"
+  },
+  {
+    "symbol":"TAPG",
+    "name":"Triputra Agro Persada"
+  },
+  {
+    "symbol":"NPGF",
+    "name":"Nusa Palapa Gemilang"
+  },
+  {
+    "symbol":"LUCY",
+    "name":"Lima Dua Lima Tiga"
+  },
+  {
+    "symbol":"ADCP",
+    "name":"Adhi Commuter Properti"
+  },
+  {
+    "symbol":"HOPE",
+    "name":"Harapan Duta Pertiwi"
+  },
+  {
+    "symbol":"MGLV",
+    "name":"Panca Anugrah Wisesa"
+  },
+  {
+    "symbol":"TRUE",
+    "name":"Triniti Dinamik"
+  },
+  {
+    "symbol":"LABA",
+    "name":"Green Power Group"
+  },
+  {
+    "symbol":"ARCI",
+    "name":"Archi Indonesia"
+  },
+  {
+    "symbol":"IPAC",
+    "name":"Era Graharealty"
+  },
+  {
+    "symbol":"MASB",
+    "name":"Bank Multiarta Sentosa"
+  },
+  {
+    "symbol":"BMHS",
+    "name":"Bundamedik"
+  },
+  {
+    "symbol":"FLMC",
+    "name":"Falmaco Nonwoven Industri"
+  },
+  {
+    "symbol":"NICL",
+    "name":"PAM Mineral"
+  },
+  {
+    "symbol":"UVCR",
+    "name":"Trimegah Karya Pratama"
+  },
+  {
+    "symbol":"BUKA",
+    "name":"Bukalapak.com"
+  },
+  {
+    "symbol":"HAIS",
+    "name":"Hasnur Internasional Shipping"
+  },
+  {
+    "symbol":"OILS",
+    "name":"Indo Oil Perkasa"
+  },
+  {
+    "symbol":"GPSO",
+    "name":"Geoprima Solusi"
+  },
+  {
+    "symbol":"MCOL",
+    "name":"Prima Andalan Mandiri"
+  },
+  {
+    "symbol":"RSGK",
+    "name":"Kedoya Adyaraya"
+  },
+  {
+    "symbol":"RUNS",
+    "name":"Global Sukses Solusi"
+  },
+  {
+    "symbol":"SBMA",
+    "name":"Surya Biru Murni Acetylene"
+  },
+  {
+    "symbol":"CMNT",
+    "name":"Cemindo Gemilang"
+  },
+  {
+    "symbol":"GTSI",
+    "name":"GTS Internasional"
+  },
+  {
+    "symbol":"IDEA",
+    "name":"Idea Indonesia Akademi"
+  },
+  {
+    "symbol":"KUAS",
+    "name":"Ace Oldfields"
+  },
+  {
+    "symbol":"BOBA",
+    "name":"Formosa Ingredient Factory"
+  },
+  {
+    "symbol":"MTEL",
+    "name":"Dayamitra Telekomunikasi"
+  },
+  {
+    "symbol":"DEPO",
+    "name":"Caturkarda Depo Bangunan"
+  },
+  {
+    "symbol":"BINO",
+    "name":"Perma Plasindo"
+  },
+  {
+    "symbol":"CMRY",
+    "name":"Cisarua Mountain Dairy"
+  },
+  {
+    "symbol":"WGSH",
+    "name":"Wira Global Solusi"
+  },
+  {
+    "symbol":"TAYS",
+    "name":"Jaya Swarasa Agung"
+  },
+  {
+    "symbol":"WMPP",
+    "name":"Widodo Makmur Perkasa"
+  },
+  {
+    "symbol":"RMKE",
+    "name":"RMK Energy"
+  },
+  {
+    "symbol":"OBMD",
+    "name":"OBM Drilchem"
+  },
+  {
+    "symbol":"AVIA",
+    "name":"Avia Avian"
+  },
+  {
+    "symbol":"IPPE",
+    "name":"Indo Pureco Pratama"
+  },
+  {
+    "symbol":"NASI",
+    "name":"Wahana Inti Makmur"
+  },
+  {
+    "symbol":"BSML",
+    "name":"Bintang Samudera Mandiri Lines"
+  },
+  {
+    "symbol":"DRMA",
+    "name":"Dharma Polimetal"
+  },
+  {
+    "symbol":"ADMR",
+    "name":"Alamtri Minerals Indonesia"
+  },
+  {
+    "symbol":"SEMA",
+    "name":"Semacom Integrated"
+  },
+  {
+    "symbol":"ASLC",
+    "name":"Autopedia Sukses Lestari"
+  },
+  {
+    "symbol":"NETV",
+    "name":"MDTV Media Technologies"
+  },
+  {
+    "symbol":"BAUT",
+    "name":"Mitra Angkasa Sejahtera"
+  },
+  {
+    "symbol":"ENAK",
+    "name":"Champ Resto Indonesia"
+  },
+  {
+    "symbol":"NTBK",
+    "name":"Nusatama Berkah"
+  },
+  {
+    "symbol":"SMKM",
+    "name":"Sumber Mas Konstruksi"
+  },
+  {
+    "symbol":"STAA",
+    "name":"Sumber Tani Agung Resources"
+  },
+  {
+    "symbol":"NANO",
+    "name":"Nanotech Indonesia Global"
+  },
+  {
+    "symbol":"BIKE",
+    "name":"Sepeda Bersama Indonesia"
+  },
+  {
+    "symbol":"WIRG",
+    "name":"WIR ASIA"
+  },
+  {
+    "symbol":"SICO",
+    "name":"Sigma Energy Compressindo"
+  },
+  {
+    "symbol":"GOTO",
+    "name":"GoTo Gojek Tokopedia"
+  },
+  {
+    "symbol":"TLDN",
+    "name":"Teladan Prima Agro"
+  },
+  {
+    "symbol":"MTMH",
+    "name":"Murni Sadar"
+  },
+  {
+    "symbol":"WINR",
+    "name":"Winner Nusantara Jaya"
+  },
+  {
+    "symbol":"IBOS",
+    "name":"Indo Boga Sukses"
+  },
+  {
+    "symbol":"OLIV",
+    "name":"Oscar Mitra Sukses Sejahtera"
+  },
+  {
+    "symbol":"ASHA",
+    "name":"Cilacap Samudera Fishing Industry"
+  },
+  {
+    "symbol":"SWID",
+    "name":"Saraswanti Indoland Development"
+  },
+  {
+    "symbol":"TRGU",
+    "name":"Cerestar Indonesia"
+  },
+  {
+    "symbol":"ARKO",
+    "name":"Arkora Hydro"
+  },
+  {
+    "symbol":"CHEM",
+    "name":"Chemstar Indonesia"
+  },
+  {
+    "symbol":"DEWI",
+    "name":"Dewi Shri Farmindo"
+  },
+  {
+    "symbol":"AXIO",
+    "name":"Tera Data Indonusa"
+  },
+  {
+    "symbol":"KRYA",
+    "name":"Bangun Karya Perkasa Jaya"
+  },
+  {
+    "symbol":"HATM",
+    "name":"Habco Trans Maritima"
+  },
+  {
+    "symbol":"RCCC",
+    "name":"Utama Radar Cahaya"
+  },
+  {
+    "symbol":"GULA",
+    "name":"Aman Agrindo"
+  },
+  {
+    "symbol":"JARR",
+    "name":"Jhonlin Agro Raya"
+  },
+  {
+    "symbol":"AMMS",
+    "name":"Agung Menjangan Mas"
+  },
+  {
+    "symbol":"RAFI",
+    "name":"Sari Kreasi Boga"
+  },
+  {
+    "symbol":"KKES",
+    "name":"Kusuma Kemindo Sentosa"
+  },
+  {
+    "symbol":"ELPI",
+    "name":"Pelayaran Nasional Ekalya Purnamasari"
+  },
+  {
+    "symbol":"EURO",
+    "name":"Estee Gold Feet"
+  },
+  {
+    "symbol":"KLIN",
+    "name":"Klinko Karya Imaji"
+  },
+  {
+    "symbol":"TOOL",
+    "name":"Rohartindo Nusantara Luas"
+  },
+  {
+    "symbol":"BUAH",
+    "name":"Segar Kumala Indonesia"
+  },
+  {
+    "symbol":"CRAB",
+    "name":"Toba Surimi Industries"
+  },
+  {
+    "symbol":"MEDS",
+    "name":"Hetzer Medical Indonesia"
+  },
+  {
+    "symbol":"COAL",
+    "name":"Black Diamond Resources"
+  },
+  {
+    "symbol":"PRAY",
+    "name":"Famon Awal Bros Sedaya"
+  },
+  {
+    "symbol":"CBUT",
+    "name":"Citra Borneo Utama"
+  },
+  {
+    "symbol":"BELI",
+    "name":"Global Digital Niaga"
+  },
+  {
+    "symbol":"MKTR",
+    "name":"Menthobi Karyatama Raya"
+  },
+  {
+    "symbol":"OMED",
+    "name":"Jayamas Medica Industri"
+  },
+  {
+    "symbol":"BSBK",
+    "name":"Wulandari Bangun Laksana"
+  },
+  {
+    "symbol":"PDPP",
+    "name":"Primadaya Plastisindo"
+  },
+  {
+    "symbol":"KDTN",
+    "name":"Puri Sentul Permai"
+  },
+  {
+    "symbol":"ZATA",
+    "name":"Bersama Zatta Jaya"
+  },
+  {
+    "symbol":"NINE",
+    "name":"Techno9 Indonesia"
+  },
+  {
+    "symbol":"MMIX",
+    "name":"Multi Medika Internasional"
+  },
+  {
+    "symbol":"PADA",
+    "name":"Personel Alih Daya"
+  },
+  {
+    "symbol":"ISAP",
+    "name":"Isra Presisi Indonesia"
+  },
+  {
+    "symbol":"VTNY",
+    "name":"Venteny Fortuna International"
+  },
+  {
+    "symbol":"SOUL",
+    "name":"Mitra Tirta Buwana"
+  },
+  {
+    "symbol":"ELIT",
+    "name":"Data Sinergitama Jaya"
+  },
+  {
+    "symbol":"BEER",
+    "name":"Jobubu Jarum Minahasa"
+  },
+  {
+    "symbol":"CBPE",
+    "name":"Citra Buana Prasida"
+  },
+  {
+    "symbol":"SUNI",
+    "name":"Sunindo Pratama"
+  },
+  {
+    "symbol":"CBRE",
+    "name":"Cakra Buana Resources Energi"
+  },
+  {
+    "symbol":"WINE",
+    "name":"Hatten Bali"
+  },
+  {
+    "symbol":"BMBL",
+    "name":"Lavender Bina Cendikia"
+  },
+  {
+    "symbol":"PEVE",
+    "name":"Penta Valent"
+  },
+  {
+    "symbol":"LAJU",
+    "name":"Jasa Berdikari Logistics"
+  },
+  {
+    "symbol":"FWCT",
+    "name":"Wijaya Cahaya Timber"
+  },
+  {
+    "symbol":"NAYZ",
+    "name":"Hassana Boga Sejahtera"
+  },
+  {
+    "symbol":"IRSX",
+    "name":"Folago Global Nusantara"
+  },
+  {
+    "symbol":"PACK",
+    "name":"Abadi Nusantara Hijau Investama"
+  },
+  {
+    "symbol":"VAST",
+    "name":"Vastland Indonesia"
+  },
+  {
+    "symbol":"CHIP",
+    "name":"Pelita Teknologi Global"
+  },
+  {
+    "symbol":"HALO",
+    "name":"Haloni Jane"
+  },
+  {
+    "symbol":"KING",
+    "name":"Hoffmen Cleanindo"
+  },
+  {
+    "symbol":"PGEO",
+    "name":"Pertamina Geothermal Energy"
+  },
+  {
+    "symbol":"FUTR",
+    "name":"Futura Energi Global"
+  },
+  {
+    "symbol":"HILL",
+    "name":"Hillcon"
+  },
+  {
+    "symbol":"BDKR",
+    "name":"Berdikari Pondasi Perkasa"
+  },
+  {
+    "symbol":"PTMP",
+    "name":"Mitra Pack"
+  },
+  {
+    "symbol":"SAGE",
+    "name":"Saptausaha Gemilangindah"
+  },
+  {
+    "symbol":"TRON",
+    "name":"Teknologi Karya Digital Nusa"
+  },
+  {
+    "symbol":"CUAN",
+    "name":"Petrindo Jaya Kreasi"
+  },
+  {
+    "symbol":"NSSS",
+    "name":"Nusantara Sawit Sejahtera"
+  },
+  {
+    "symbol":"GTRA",
+    "name":"Grahaprima Suksesmandiri"
+  },
+  {
+    "symbol":"HAJJ",
+    "name":"Arsy Buana Travelindo"
+  },
+  {
+    "symbol":"JATI",
+    "name":"Informasi Teknologi Indonesia"
+  },
+  {
+    "symbol":"TYRE",
+    "name":"King Tire Indonesia"
+  },
+  {
+    "symbol":"MPXL",
+    "name":"MPX Logistics International"
+  },
+  {
+    "symbol":"SMIL",
+    "name":"Sarana Mitra Luas"
+  },
+  {
+    "symbol":"KLAS",
+    "name":"Pelayaran Kurnia Lautan Semesta"
+  },
+  {
+    "symbol":"MAXI",
+    "name":"Maxindo Karya Anugerah"
+  },
+  {
+    "symbol":"VKTR",
+    "name":"VKTR Teknologi Mobilitas"
+  },
+  {
+    "symbol":"RELF",
+    "name":"Graha Mitra Asia"
+  },
+  {
+    "symbol":"AMMN",
+    "name":"Amman Mineral Internasional"
+  },
+  {
+    "symbol":"CRSN",
+    "name":"Carsurin"
+  },
+  {
+    "symbol":"GRPM",
+    "name":"Graha Prima Mentari"
+  },
+  {
+    "symbol":"WIDI",
+    "name":"Widiant Jaya Krenindo"
+  },
+  {
+    "symbol":"TGUK",
+    "name":"Platinum Wahab Nusantara"
+  },
+  {
+    "symbol":"INET",
+    "name":"Sinergi Inti Andalan Prima"
+  },
+  {
+    "symbol":"MAHA",
+    "name":"Mandiri Herindo Adiperkasa"
+  },
+  {
+    "symbol":"RMKO",
+    "name":"Royaltama Mulia Kontraktorindo"
+  },
+  {
+    "symbol":"CNMA",
+    "name":"Nusantara Sejahtera Raya"
+  },
+  {
+    "symbol":"FOLK",
+    "name":"Multi Garam Utama"
+  },
+  {
+    "symbol":"HBAT",
+    "name":"Minahasa Membangun Hebat"
+  },
+  {
+    "symbol":"GRIA",
+    "name":"Ingria Pratama Capitalindo"
+  },
+  {
+    "symbol":"PPRI",
+    "name":"Paperocks Indonesia"
+  },
+  {
+    "symbol":"ERAL",
+    "name":"Sinar Eka Selaras"
+  },
+  {
+    "symbol":"CYBR",
+    "name":"ITSEC Asia"
+  },
+  {
+    "symbol":"MUTU",
+    "name":"Mutuagung Lestari"
+  },
+  {
+    "symbol":"LMAX",
+    "name":"Lupromax Pelumas Indonesia"
+  },
+  {
+    "symbol":"HUMI",
+    "name":"Humpuss Maritim Internasional"
+  },
+  {
+    "symbol":"MSIE",
+    "name":"Multisarana Intan Eduka"
+  },
+  {
+    "symbol":"RSCH",
+    "name":"Charlie Hospital Semarang"
+  },
+  {
+    "symbol":"BABY",
+    "name":"Multitrend Indo"
+  },
+  {
+    "symbol":"AEGS",
+    "name":"Anugerah Spareparts Sejahtera"
+  },
+  {
+    "symbol":"IOTF",
+    "name":"Sumber Sinergi Makmur"
+  },
+  {
+    "symbol":"KOCI",
+    "name":"Kokoh Exa Nusantara"
+  },
+  {
+    "symbol":"PTPS",
+    "name":"Pulau Subur"
+  },
+  {
+    "symbol":"BREN",
+    "name":"Barito Renewables Energy"
+  },
+  {
+    "symbol":"STRK",
+    "name":"Lovina Beach Brewery"
+  },
+  {
+    "symbol":"KOKA",
+    "name":"Koka Indonesia"
+  },
+  {
+    "symbol":"LOPI",
+    "name":"Logisticsplus International"
+  },
+  {
+    "symbol":"UDNG",
+    "name":"Agro Bahari Nusantara"
+  },
+  {
+    "symbol":"RGAS",
+    "name":"Kian Santang Muliatama"
+  },
+  {
+    "symbol":"MSTI",
+    "name":"Mastersystem Infotama"
+  },
+  {
+    "symbol":"IKPM",
+    "name":"Ikapharmindo Putramas"
+  },
+  {
+    "symbol":"AYAM",
+    "name":"Janu Putra Sejahtera"
+  },
+  {
+    "symbol":"SURI",
+    "name":"Maja Agung Latexindo"
+  },
+  {
+    "symbol":"ASLI",
+    "name":"Asri Karya Lestari"
+  },
+  {
+    "symbol":"GRPH",
+    "name":"Griptha Putra Persada"
+  },
+  {
+    "symbol":"SMGA",
+    "name":"Sumber Mineral Global Abadi"
+  },
+  {
+    "symbol":"UNTD",
+    "name":"Terang Dunia Internusa"
+  },
+  {
+    "symbol":"TOSK",
+    "name":"Topindo Solusi Komunika"
+  },
+  {
+    "symbol":"MPIX",
+    "name":"Mitra Pedagang Indonesia"
+  },
+  {
+    "symbol":"ALII",
+    "name":"Ancara Logistics Indonesia"
+  },
+  {
+    "symbol":"MKAP",
+    "name":"Multikarya Asia Pasifik Raya"
+  },
+  {
+    "symbol":"MEJA",
+    "name":"Harta Djaya Karya"
+  },
+  {
+    "symbol":"LIVE",
+    "name":"Homeco Victoria Makmur"
+  },
+  {
+    "symbol":"HYGN",
+    "name":"Ecocare Indo Pasifik"
+  },
+  {
+    "symbol":"BAIK",
+    "name":"Bersama Mencapai Puncak"
+  },
+  {
+    "symbol":"VISI",
+    "name":"Satu Visi Putra"
+  },
+  {
+    "symbol":"AREA",
+    "name":"Dunia Virtual Online"
+  },
+  {
+    "symbol":"MHKI",
+    "name":"Multi Hanna Kreasindo"
+  },
+  {
+    "symbol":"ATLA",
+    "name":"Atlantis Subsea Indonesia"
+  },
+  {
+    "symbol":"DATA",
+    "name":"Remala Abadi"
+  },
+  {
+    "symbol":"SOLA",
+    "name":"Xolare RCR Energy"
+  },
+  {
+    "symbol":"BATR",
+    "name":"Benteng Api Technic"
+  },
+  {
+    "symbol":"SPRE",
+    "name":"Soraya Berjaya Indonesia"
+  },
+  {
+    "symbol":"PART",
+    "name":"Cipta Perdana Lancar"
+  },
+  {
+    "symbol":"GOLF",
+    "name":"Intra Golflink Resorts"
+  },
+  {
+    "symbol":"ISEA",
+    "name":"Indo American Seafoods"
+  },
+  {
+    "symbol":"BLES",
+    "name":"Superior Prima Sukses"
+  },
+  {
+    "symbol":"GUNA",
+    "name":"Gunanusa Eramandiri"
+  },
+  {
+    "symbol":"LABS",
+    "name":"UBC Medical Indonesia"
+  },
+  {
+    "symbol":"DOSS",
+    "name":"Global Sukses Digital"
+  },
+  {
+    "symbol":"NEST",
+    "name":"Esta Indonesia"
+  },
+  {
+    "symbol":"PTMR",
+    "name":"Master Print"
+  },
+  {
+    "symbol":"VERN",
+    "name":"Verona Indah Pictures"
+  },
+  {
+    "symbol":"DAAZ",
+    "name":"Daaz Bara Lestari"
+  },
+  {
+    "symbol":"BOAT",
+    "name":"Newport Marine Services"
+  },
+  {
+    "symbol":"NAIK",
+    "name":"Adiwarna Anugerah Abadi"
+  },
+  {
+    "symbol":"AADI",
+    "name":"Adaro Andalan Indonesia"
+  },
+  {
+    "symbol":"MDIY",
+    "name":"Daya Intiguna Yasa"
+  },
+  {
+    "symbol":"KSIX",
+    "name":"Kentanix Supra International"
+  },
+  {
+    "symbol":"RATU",
+    "name":"Raharja Energi Cepu"
+  },
+  {
+    "symbol":"YOII",
+    "name":"Asuransi Digital Bersama"
+  },
+  {
+    "symbol":"HGII",
+    "name":"Hero Global Investment"
+  },
+  {
+    "symbol":"BRRC",
+    "name":"Raja Roti Cemerlang"
+  },
+  {
+    "symbol":"DGWG",
+    "name":"Delta Giri Wacana"
+  },
+  {
+    "symbol":"CBDK",
+    "name":"Bangun Kosambi Sukses"
+  },
+  {
+    "symbol":"OBAT",
+    "name":"Brigit Biofarmaka Teknologi"
+  },
+  {
+    "symbol":"MINE",
+    "name":"Sinar Terang Mandiri"
+  },
+  {
+    "symbol":"ASPR",
+    "name":"Asia Pramulia"
+  },
+  {
+    "symbol":"PSAT",
+    "name":"Pancaran Samudera Transport"
+  },
+  {
+    "symbol":"COIN",
+    "name":"Indokripto Koin Semesta"
+  },
+  {
+    "symbol":"CDIA",
+    "name":"Chandra Daya Investasi"
+  },
+  {
+    "symbol":"BLOG",
+    "name":"Trimitra Trans Persada"
+  },
+  {
+    "symbol":"MERI",
+    "name":"Merry Riana Edukasi"
+  },
+  {
+    "symbol":"CHEK",
+    "name":"Diastika Biotekindo"
+  },
+  {
+    "symbol":"PMUI",
+    "name":"Prima Multi Usaha Indonesia"
+  },
+  {
+    "symbol":"EMAS",
+    "name":"Merdeka Gold Resources"
+  },
+  {
+    "symbol":"PJHB",
+    "name":"Pelayaran Jaya Hidup Baru"
+  },
+  {
+    "symbol":"RLCO",
+    "name":"Abadi Lestari Indonesia"
+  },
+  {
+    "symbol":"SUPA",
+    "name":"Super Bank Indonesia"
+  },
+  {
+    "symbol":"WBSA",
+    "name":"BSA Logistics Indonesia"
+  },
+  {
+    "symbol":"KAQI",
+    "name":"Jantra Grupo Indonesia"
+  },
+  {
+    "symbol":"YUPI",
+    "name":"Yupi Indo Jelly Gum"
+  },
+  {
+    "symbol":"FORE",
+    "name":"Fore Kopi Indonesia"
+  },
+  {
+    "symbol":"MDLA",
+    "name":"Medela Potentia"
+  },
+  {
+    "symbol":"DKHH",
+    "name":"Cipta Sarana Medika"
+  },
+  {
+    "symbol":"AYLS",
+    "name":"Agro Yasa Lestari"
+  },
+  {
+    "symbol":"DADA",
+    "name":"Diamond Citra Propertindo"
+  },
+  {
+    "symbol":"ASPI",
+    "name":"Andalan Sakti Primaindo"
+  },
+  {
+    "symbol":"ESTA",
+    "name":"Esta Multi Usaha"
+  },
+  {
+    "symbol":"BESS",
+    "name":"Batulicin Nusantara Maritim"
+  },
+  {
+    "symbol":"AMAN",
+    "name":"Makmur Berkah Amanda"
+  },
+  {
+    "symbol":"CARE",
+    "name":"Metro Healthcare Indonesia"
+  },
+  {
+    "symbol":"PIPA",
+    "name":"Multi Makmur Lemindo"
+  },
+  {
+    "symbol":"NCKL",
+    "name":"Trimegah Bangun Persada"
+  },
+  {
+    "symbol":"MENN",
+    "name":"Menn Teknologi Indonesia"
+  },
+  {
+    "symbol":"AWAN",
+    "name":"Era Digital Media"
+  },
+  {
+    "symbol":"MBMA",
+    "name":"Merdeka Battery Materials"
+  },
+  {
+    "symbol":"RAAM",
+    "name":"Tripar Multivision Plus"
+  },
+  {
+    "symbol":"DOOH",
+    "name":"Era Media Sejahtera"
+  },
+  {
+    "symbol":"CGAS",
+    "name":"Citra Nusantara Gemilang"
+  },
+  {
+    "symbol":"NICE",
+    "name":"Adhi Kartiko Pratama"
+  },
+  {
+    "symbol":"MSJA",
+    "name":"Multi Spunindo Jaya"
+  },
+  {
+    "symbol":"SMLE",
+    "name":"Sinergi Multi Lestarindo"
+  },
+  {
+    "symbol":"ACRO",
+    "name":"Samcro Hyosung Adilestari"
+  },
+  {
+    "symbol":"MANG",
+    "name":"Manggung Polahraya"
+  },
+  {
+    "symbol":"WIFI",
+    "name":"Solusi Sinergi Digital"
+  },
+  {
+    "symbol":"FAPA",
+    "name":"FAP Agri"
+  },
+  {
+    "symbol":"DCII",
+    "name":"DCI Indonesia"
+  },
+  {
+    "symbol":"KETR",
+    "name":"Ketrosden Triasmitra"
+  },
+  {
+    "symbol":"DGNS",
+    "name":"Diagnos Laboratorium Utama"
+  },
+  {
+    "symbol":"UFOE",
+    "name":"Damai Sejahtera Abadi"
+  },
+  {
+    "symbol":"ADMF",
+    "name":"Adira Dinamika Multi Finance"
+  },
+  {
+    "symbol":"ADMG",
+    "name":"Polychem Indonesia"
+  },
+  {
+    "symbol":"ADRO",
+    "name":"Alamtri Resources Indonesia"
+  },
+  {
+    "symbol":"AGII",
+    "name":"Samator Indo Gas"
+  },
+  {
+    "symbol":"AGRO",
+    "name":"Bank Raya Indonesia"
+  },
+  {
+    "symbol":"AGRS",
+    "name":"Bank IBK Indonesia"
+  },
+  {
+    "symbol":"AHAP",
+    "name":"Asuransi Harta Aman Pratama"
+  },
+  {
+    "symbol":"AIMS",
+    "name":"Artha Mahiya Investama"
+  },
+  {
+    "symbol":"PNSE",
+    "name":"Pudjiadi & Sons"
+  },
+  {
+    "symbol":"POLY",
+    "name":"Asia Pacific Fibers"
+  },
+  {
+    "symbol":"POOL",
+    "name":"Pool Advista Indonesia"
+  },
+  {
+    "symbol":"PPRO",
+    "name":"PP Properti"
+  }
+]
